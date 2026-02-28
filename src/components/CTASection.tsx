@@ -1,6 +1,7 @@
 import { ShieldCheck, ArrowRight } from 'lucide-react';
 import { useScrollAnimation } from '../hooks/useScrollAnimation';
 import { AFFILIATE_LINK } from '../constants';
+import UrgencyBadge from './UrgencyBadge';
 
 export default function CTASection() {
   const ref = useScrollAnimation();
@@ -25,15 +26,18 @@ export default function CTASection() {
             Your best self is waiting.
           </p>
 
-          <a
-            href={AFFILIATE_LINK}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-cta inline-flex items-center gap-3 px-12 py-5 rounded-full text-2xl shadow-2xl mb-5"
-          >
-            CLAIM YOUR DISCOUNT NOW
-            <ArrowRight className="w-6 h-6" />
-          </a>
+          <div className="flex flex-col items-center">
+            <a
+              href={AFFILIATE_LINK}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-cta inline-flex items-center gap-3 px-12 py-5 rounded-full text-2xl shadow-2xl mb-3"
+            >
+              CLAIM YOUR DISCOUNT NOW
+              <ArrowRight className="w-6 h-6" />
+            </a>
+            <UrgencyBadge />
+          </div>
 
           <div className="flex flex-wrap items-center justify-center gap-2 text-white/60 text-sm font-body">
             <ShieldCheck className="w-4 h-4 text-primary-mid" />

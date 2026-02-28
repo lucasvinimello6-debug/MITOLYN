@@ -1,5 +1,6 @@
 import { Star, Shield, Leaf, Award } from 'lucide-react';
 import { AFFILIATE_LINK } from '../constants';
+import UrgencyBadge from './UrgencyBadge';
 
 const trustBadges = [
   { Icon: Shield, label: '60-Day Guarantee' },
@@ -33,14 +34,17 @@ export default function HeroSection() {
         </p>
 
         {/* Primary CTA */}
-        <a
-          href={AFFILIATE_LINK}
-          target="_blank"
-          rel="noopener noreferrer"
-          className="btn-cta px-12 py-5 rounded-full text-2xl shadow-xl mb-3"
-        >
-          GET INSTANT ACCESS →
-        </a>
+        <div className="flex flex-col items-center">
+          <a
+            href={AFFILIATE_LINK}
+            target="_blank"
+            rel="noopener noreferrer"
+            className="btn-cta px-12 py-5 rounded-full text-2xl shadow-xl mb-3"
+          >
+            GET INSTANT ACCESS →
+          </a>
+          <UrgencyBadge />
+        </div>
 
         {/* Risk copy */}
         <p className="text-white/65 text-sm font-body mb-10">

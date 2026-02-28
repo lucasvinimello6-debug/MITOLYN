@@ -1,6 +1,7 @@
 import { CircleCheck } from 'lucide-react';
 import { useScrollAnimation } from '../hooks/useScrollAnimation';
 import { AFFILIATE_LINK } from '../constants';
+import UrgencyBadge from './UrgencyBadge';
 
 const ingredients = [
   { name: 'Coenzyme Q10 (CoQ10)', benefit: 'Essential for the electron transport chain and overall mitochondrial function' },
@@ -65,14 +66,17 @@ export default function IngredientsSection() {
               ))}
             </ul>
 
-            <a
-              href={AFFILIATE_LINK}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="btn-cta px-8 py-4 rounded-full text-xl shadow-lg"
-            >
-              TRY MITOLYN TODAY →
-            </a>
+            <div className="flex flex-col items-center sm:items-start lg:items-center xl:items-start w-max">
+              <a
+                href={AFFILIATE_LINK}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="btn-cta px-8 py-4 rounded-full text-xl shadow-lg mb-2"
+              >
+                TRY MITOLYN TODAY →
+              </a>
+              <UrgencyBadge theme="light" />
+            </div>
           </div>
         </div>
       </div>
